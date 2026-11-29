@@ -1,139 +1,36 @@
 ---
 name: rules-horror-short-storytelling
 description: >-
-  Create short-form vertical horror video concepts, scripts, and storyboards
-  using the 60-second "Rules Horror" serialized storytelling formula (inspired
-  by Thai 2D animated TikTok horror series). Use when the user asks to write a
-  TikTok/Reels/Shorts horror script, design a rules-based mystery episode, plan
-  a creepy short-form video concept, or apply high-retention storytelling
-  techniques (paradox hook, rule escalation, visual clues, double twist, and
-  next-episode binge loop).
+  Write and produce Thai rules-horror shorts and serialized episodes, including
+  research, scripts, shot lists, consistent character designs, Thai voice-over,
+  subtitles, and playable vertical video. Use for กฎสยองขวัญ, เรื่องผีแบ่ง EP,
+  or when continuing or revising an existing rules-horror production.
 ---
 
-# Rules-Horror Short-Form Storytelling
+# Rules Horror สำหรับบทและวิดีโอภาษาไทย
 
-Create high-retention, ~60-second vertical (9:16) serialized horror video concepts, scripts, and shot lists using the **Rules-Horror 6-Beat Formula**.
+## เลือกงานที่จะส่ง
 
-## Core Video Concept
+- ไอเดีย โครงเรื่อง หรือบท ให้ส่งตามที่ขอ พร้อมเวลาและสิ่งที่คนดูจะเห็นหรือได้ยินตามความละเอียดที่จำเป็น ดู [การค้นคว้าและเขียนบท](references/story-development.md)
+- เมื่อขอวิดีโอ ให้ผลิตคลิปของตอนที่สั่งจนเป็นไฟล์ที่เปิดได้ พร้อมพากย์ ซับ และเสียงประกอบตามขอบเขต ดู [การผลิตและตรวจวิดีโอ](references/video-production.md)
+- เมื่อขอเฉพาะคำอธิบายโพสต์ ให้เขียนจากตอนที่ทำจริง เกริ่นเดิมพันและเบาะแส แล้วหยุดก่อนจุดเฉลยสำคัญ
+- เมื่อต่อยอดงานเดิม ให้เปิดบทล่าสุด ภาพอ้างอิง และไฟล์งานที่ใช้ผลิต คงชื่อ รูปลักษณ์ อุปกรณ์ กฎ และเสียงประจำตัวตามตอนที่เผยแพร่หรือส่งมอบล่าสุด เว้นแต่ผู้ใช้ขอแก้จุดนั้น
 
-- **Format**: 9:16 vertical short-form video (~55–65 seconds), designed for TikTok / Reels / YouTube Shorts.
-- **Sub-genre**: **Rules Horror (กฎสยองขวัญ)** + **Serialized Mini-Series** (e.g., `ภาค X · EP.Y`).
-- **Visual Approach**: Minimalist 2D flat animation / motion graphic with dark, low-key lighting, clear facial expressions, and **diegetic UI/props** (handwritten rulebooks, phone screens, timestamps, location tags) doing the heavy lifting instead of long exposition.
-- **Pacing**: Fast, punchy Thai narration with short on-screen captions (1–2 seconds per beat) and zero wasted intro time.
+ใช้ความยาวและสัดส่วนที่ผู้ใช้ระบุ งานคลิปแนวตั้งใช้ 9:16 และประมาณหนึ่งนาทีได้เมื่อผู้ใช้ไม่กำหนดเวลา ถ้าขอเรื่องยาว 10 นาทีแบ่ง 3 ตอนและให้ทำ EP.1 ก่อน ให้วางความยาวทั้งสามตอนให้รวม 10 นาที เช่น 3:20, 3:15, 3:25 เขียนหรือผลิตเต็มเฉพาะ EP.1 และเก็บตอนถัดไปเป็นโครง
 
----
+## วางเรื่องให้ติดตามได้
 
-## The 6-Beat Storytelling Blueprint (60 Seconds)
+1. **เริ่มที่เหตุผิดปกติ** เปิดด้วยภาพหรือประโยคที่ดูขัดกับสิ่งที่ตัวละครกำลังทำ จากนั้นพาคนดูกลับมารู้ว่าใครมาที่นี่เพื่ออะไร ใครได้อะไร และจะออกไปได้เมื่อไร
+2. **กำหนดกฎที่มีผลกับการตัดสินใจ** จดเงื่อนไขที่ทำให้กฎเริ่มใช้ การกระทำที่ห้ามหรือบังคับ และผลที่เรื่องจะเผย คนดูควรเข้าใจกฎก่อนตัวละครต้องเลือกว่าจะทำตามไหม
+3. **ปูหลักฐานไว้ก่อนใช้** ใช้วัตถุ ข้อความในฉาก หรือพฤติกรรมปกติให้คนดูจำได้ แล้วใช้หลักฐานชิ้นเดิมเปลี่ยนความหมายในฉากเฉลย เก็บว่าใครเห็นอะไรและเกิดขึ้นเวลาไหน
+4. **ให้ภาพและเสียงยืนยันคนละชั้น** เริ่มจากหลักฐานขัดกับที่ตัวละครจำได้ แล้วให้เหตุการณ์ที่ได้ยินหรือเห็นในสถานที่จริงเปลี่ยนเดิมพัน เช่น รูปแสดงว่าคนหนึ่งหายไป และในห้องกลับมีเสียงของเขาจากอีกตำแหน่ง
+5. **ปิดเหตุการณ์ของตอนแล้วเปิดคำถามถัดไป** จบด้วยผลของสิ่งที่เพิ่งเกิด ก่อนขึ้นชื่อตอนหรือทีเซอร์ บทตอนจบของซีรีส์ต้องจ่ายคืนเบาะแสที่ทำให้เรื่องคลี่คลาย
 
-Structure every episode into these 6 tightly timed beats:
+เมื่อค้นคว้าหรือใช้สถานที่ ประเพณี หรือเหตุการณ์จริง ให้ดูแหล่งอ้างอิงที่เชื่อถือได้ จดว่ารายละเอียดใดมาจากแหล่งไหน และเขียนให้เห็นขอบเขตระหว่างบริบทจริงกับกฎเหนือธรรมชาติของเรื่อง
 
-| Beat | Time | Role | Formula & Technique |
-| :--- | :--- | :--- | :--- |
-| **1. Paradox Hook** | `00:00–00:03` | Stop the scroll | Open immediately with a 2-line contradictory condition — no greeting, no title card. Example pattern: *"ถ้าคุณ [ทำกิจกรรมปกติกับคน X คน]... แต่ [ผลลัพธ์ที่เป็นไปไม่ได้/เกินมา 1]..."* |
-| **2. Rule Escalation** | `00:04–00:12` | Establish stakes & lore | Show a numbered list of rules where earlier rules hint at a bigger universe (some faded or redacted with `...`), then spotlight the **new rule** for this episode. Add an uncanny personal hook (e.g., *"เป็นลายมือตัวเอง แต่จำไม่ได้ว่าเขียน"*). |
-| **3. Rapid Grounding & Cast Contrast** | `00:13–00:25` | Build realism fast | Anchor the setting with 2–3 hyper-specific details (case number, temperature, location tag like `• พบในคลองหลังวัด`). Introduce a tight cast of **3 contrasting roles**: (1) the cautious rule-follower, (2) the casual/modern trigger who breaks tension (e.g., taking a selfie), and (3) a familiar/veteran wildcard character. |
-| **4. Visual Clue & Counting Tension** | `00:26–00:40` | Escalate dread | Reveal the anomaly through a **recording or mirror/photo** (something noticed slightly too late). Pair a whispered prohibition (*"อย่าหันไปนะ..."*) with a **slow rhythmic beat** like counting (`หนึ่ง... สอง... สาม...`) reinforced by on-screen numbers. |
-| **5. Double Twist (Reality Break)** | `00:41–00:54` | Deliver the payoff | Hit **two consecutive twists**: **(A) Evidence Mismatch** — re-checking the photo/device reveals someone is missing or swapped (highlight with a bold red callout tag); **(B) Physical Payoff** — cut to the source of dread with an unmistakable sensory cue (e.g., knocking from inside a sealed coffin: `ก๊อก ก๊อก ก๊อก...`) + an unanswered final question. |
-| **6. Delayed Title & Binge Loop** | `00:55–01:02` | Drive EP.2 views | Place the **Episode Title Card at the end** (never the start) so the first 3 seconds stay pure hook. Immediately reveal **`ตอนต่อไป EP.(N+1)`** with a catchy title and a **1-line forbidden rule teaser** (e.g., *"ห้ามรับของ... จากมือคนที่ไม่มีเงา"*) to pull viewers to the profile. |
+## ทำให้พร้อมผลิต
 
----
-
-## Visual & Motion Storytelling Techniques
-
-Apply these visual devices when designing scenes and storyboards:
-
-1. **Props as Narrators (เล่าด้วยวัตถุแทนคำอธิบาย)**
-   - **Rulebook page**: Show previous rules faded above and the active rule enlarged/highlighted below. Leave 1–2 rules as `...` to spark curiosity.
-   - **Phone screen UI**: Include realistic status bar details (clock vs. photo timestamp mismatch, e.g., `02:13` vs. `วันนี้ 23:52`) so observant viewers pause and rewatch.
-   - **Documentary micro-tags**: Brief top-left pill labels (`• สถานที่ / ข้อมูลสำคัญ`) to establish setting in under 1 second.
-2. **Typography & Color Hierarchy**
-   - **White with dark outline**: Standard narration/dialogue subtitles (3–7 words per line).
-   - **Gold / Yellow highlight**: Key rule numbers, crucial clues, or eerie details.
-   - **Red badge / banner**: Sudden realization or twist reveal (e.g., `ลุงเปียหายไป`).
-   - **Kinetic SFX text**: Render critical sound effects visually (`ก๊อก ก๊อก ก๊อก...`) so the scare lands even on mute.
-3. **Rule of Three Framing**
-   - Keep characters silhouetted or symmetrically framed around the central dread object in the opening shot, then tighten to medium close-ups as tension rises.
-
----
-
-## Audio & Voice Acting Direction (เสียงพูดแยกตามตัวละคร)
-
-Never use a single flat voice for the whole video. Differentiate **narrator** and **each character's voice** so viewers instantly recognize who is speaking and feel the tonal shift:
-
-- **Narrator (ผู้เล่าเรื่อง)**: Calm, low-pitched, steady cadence; crisp pauses before twists.
-- **Role 1 — Cautious Protagonist (คนระวังกฎ)**: Young adult, tense/serious tone; drops to an urgent whisper during danger (*"อย่าหันไปนะ..."*).
-- **Role 2 — Casual Trigger (คนสายชิล/ตัวจุดชนวน)**: Brighter, lighter, faster delivery at the start (*"เซลฟี่ก่อนเฝ้าคืนแรกค่ะ"*) to create stark contrast before panic sets in.
-- **Role 3 — Veteran / Wildcard (ตัวละครอาวุโส/ตัวแปร)**: Older, slightly raspy or slower, unmistakable cadence; can sound eerily calm or off-key during counting/twist beats.
-- **Audio Contrast Principle**: Use sudden silence, breath, or a sharp switch from cheerful dialogue to whispered tension + diegetic SFX (`ก๊อก ก๊อก ก๊อก...`) to maximize impact.
-- Always tag every spoken line in the script with `[ผู้พูด | โทนเสียง]` so it is ready for multi-voice TTS or voice acting.
-
----
-
-## Retention & Comment-Bait Mechanics
-
-Bake at least 2 of these into every episode:
-
-- **Rewatch Easter Eggs**: Plant a small visual contradiction (timestamp, headcount, background figure, object temperature) that rewards pausing or watching twice.
-- **Returning Lore / Wildcard Character**: Reuse a memorable recurring character or past rule so returning viewers comment immediately about continuity.
-- **Cultural / Superstition Resonance**: Ground rules in familiar local beliefs (e.g., midnight hours, incense burning out, answering a voice calling your name, unclaimed spirits) to trigger instinctive protective comments (*"ไม่เล่น"*, *"ไม่รับเข้าฝัน"*), boosting engagement.
-- **Unresolved Final Question**: End the narration right before the answer, forcing viewers to theorize in the comments and click EP.2.
-
----
-
-## Workflow
-
-When the user asks to create a horror short video concept or script with this skill:
-
-1. **Clarify or Infer Inputs** (ask briefly only if completely missing; otherwise propose strong defaults):
-   - Setting / theme (e.g., เฝ้าศพ, รปภ.กะดึก, หอพักเก่า, โรงพยาบาลร้าง)
-   - Standalone episode or part of a series (specify `ภาค / EP`)
-   - Target tone (หลอนเงียบ/จิตวิทยา vs. หลอนลุ้นระทึก)
-2. **Design the Core Rule & Double Twist First**
-   - Draft the 1-sentence **Active Rule**, the **Paradox Hook**, **Twist 1 (Evidence Mismatch)**, and **Twist 2 (Sensory Payoff)** before writing the full script.
-3. **Write the 6-Beat Script + Shot List**
-   - Use the output template below. Keep spoken Thai natural, crisp, and paced for ~130–160 words total (~60 seconds).
-4. **Run the Quality Checklist** before finalizing:
-   - [ ] Does `00:00–00:03` open with a paradox/curiosity gap (no greeting, no title card)?
-   - [ ] Is every subtitle line short enough to read in 1–2 seconds?
-   - [ ] Does each character (plus the narrator) have a distinct voice profile and tagged dialogue lines?
-   - [ ] Are there at least 2 visual/diegetic clues (props, UI timestamps, text SFX)?
-   - [ ] Does the ending deliver a 2-layer twist and a **Next-EP rule teaser**?
-
----
-
-## Output Template
-
-```markdown
-# [ชื่อซีรีส์] — ภาค [X] · EP.[Y]: [ชื่อตอน]
-
-## 1. Concept, Core Rule & Voice Cast
-- **Logline**: [1 ประโยคสรุปไอเดีย]
-- **Active Rule**: กฎข้อ [N] — "[ข้อความกฎ]"
-- **Double Twist**:
-  1. [Evidence Mismatch]
-  2. [Physical / Sensory Payoff]
-- **Rewatch Easter Egg**: [รายละเอียดเล็กๆ ที่ซ่อนในเฟรม]
-
-### Voice Cast (เสียงพูดแยกตามตัวละคร)
-| ตัวละคร / บทบาท | ลักษณะเสียง (Voice Profile) | จังหวะ / อารมณ์หลัก |
-| :--- | :--- | :--- |
-| **ผู้เล่า (Narrator)** | ทุ้ม นุ่ม นิ่ง | กระชับ เว้นจังหวะก่อนหักมุม |
-| **[ชื่อตัวเอก] (คนระวังกฎ)** | ชาย/หญิง วัยรุ่น-วัยทำงาน โทนจริงจัง | ระแวง กระซิบเตือนเวลาตึงเครียด |
-| **[ชื่อตัวจุดชนวน] (สายชิล)** | เสียงใส พูดไว สดใส | ร่าเริงตอนต้น ตัดอารมณ์เป็นตกใจ |
-| **[ชื่อตัวแปร] (อาวุโส/ตัวแปร)** | เสียงแก่กว่า แหบ/ช้า มีเอกลักษณ์ | ใจเย็นผิดปกติ หรือชวนขนลุกตอนนับ |
-
-## 2. 60-Second Script & Storyboard
-
-| เวลา | Beat | ภาพ / Visual & UI Overlay | บทพากย์ / บทพูด (`[ผู้พูด \| โทนเสียง]`) | เสียง / SFX |
-| :--- | :--- | :--- | :--- | :--- |
-| 00:00–00:03 | 1. Paradox Hook | ... | `[Narrator \| นิ่ง ลึกลับ]` ... | ... |
-| 00:04–00:12 | 2. Rule Escalation | ... | ... | ... |
-| 00:13–00:25 | 3. Grounding & Cast | ... | ... | ... |
-| 00:26–00:40 | 4. Clue & Tension | ... | ... | ... |
-| 00:41–00:54 | 5. Double Twist | ... | ... | ... |
-| 00:55–01:02 | 6. Title & Next EP | ... | ... | ... |
-
-## 3. Next-EP Binge Hook
-- **ตอนต่อไป**: EP.[Y+1] [ชื่อตอน]
-- **Teaser Rule**: "[คำเตือนสั้น 1 ประโยค]"
-```
+- ใช้ประโยคไทยธรรมชาติและทดสอบว่าอ่านออกเสียงได้ทัน แยก `ผู้พูด`, `คำกำกับน้ำเสียง` และ `ข้อความที่จะพูด` ออกจากกัน ให้ภาพแสดงสิ่งที่เห็นชัดอยู่แล้ว และใช้บทพูดกับข้อมูลที่คนดูยังต้องรู้
+- ทำแผ่นอ้างอิงตัวละครเมื่อจะใช้คนเดิมในหลายช็อตหรือหลายตอน ระบุจุดจำที่มีผลกับเรื่อง รวมตำแหน่งซ้ายและขวาจากมุมของตัวละคร และกำหนดเสียงประจำตัวไว้ด้วย
+- ถ้าจะพากย์ด้วย Google Gemini TTS ให้ใช้การตั้งค่าที่มีอยู่ สร้างเสียงทดสอบสั้นก่อนส่งทั้งบท และใช้เสียงเดิมกับตัวละครเดิม ดูตัวอย่างข้อมูลและ [สคริปต์สร้าง WAV](scripts/gemini_tts.py) ใน [คู่มือผลิตวิดีโอ](references/video-production.md) ถ้ายืนยันตัวตนไม่ได้ ให้ทำส่วนอื่นต่อ แจ้งสิ่งที่ต้องแก้ และระบุสถานะเสียงตามที่ทำได้จริง
+- ก่อนส่งคลิป เปิดตรวจต้นเรื่อง ช่วงเฉลย และท้ายตอน ตรวจความยาว ภาพ เสียง ซับไทย ความต่อเนื่องของตัวละคร และไฟล์ที่เปิดเล่นได้ ส่งลิงก์วิดีโอจริง คู่กับบทหรือเอกสารที่ผู้ใช้ขอ

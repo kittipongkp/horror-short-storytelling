@@ -1,22 +1,20 @@
-# Horror Short Storytelling Skill
+# Rules Horror Short Storytelling
 
-An agent skill (`rules-horror-short-storytelling`) for creating high-retention, ~60-second vertical (9:16) **Rules Horror** serialized short-form video concepts, scripts, voice casts, and storyboards for TikTok, Reels, and YouTube Shorts.
+สกิลสำหรับค้นคว้า เขียนบท และผลิตวิดีโอ **กฎสยองขวัญภาษาไทย** ทั้งคลิปสั้นและเรื่องต่อเนื่องหลาย EP ใช้กับงานบทอย่างเดียว งานสตอรีบอร์ด งานผลิตวิดีโอ หรือการต่อจากตอนที่มีอยู่แล้ว
 
-## What's Inside
+- [SKILL.md](SKILL.md) วิธีเลือกขอบเขตงาน วางกฎและเบาะแส และตรวจสิ่งที่จะส่ง
+- [การค้นคว้าและเขียนบท](references/story-development.md) ตัวอย่างจังหวะคลิป 1 นาทีและ EP.1 ฉบับ 3:20 ที่นำไปผลิตจริง
+- [การผลิตวิดีโอและพากย์ไทย](references/video-production.md) วิธีคุมภาพตัวละคร ใส่ซับ ผสมเสียง และตรวจไฟล์ MP4
+- [ตัวช่วย Gemini TTS](scripts/gemini_tts.py) สร้าง WAV แยกตามคิวจากบท JSON ด้วย `gemini-api` ที่ตั้งค่าไว้
 
-- [`SKILL.md`](./SKILL.md) — Complete storytelling blueprint covering:
-  - **6-Beat 60-Second Formula** (Paradox Hook → Rule Escalation → Rapid Grounding & Cast Contrast → Visual Clue & Counting Tension → Double Twist → Delayed Title & Binge Loop)
-  - **Visual & Motion Storytelling** (props as narrators, UI/timestamp clues, typography hierarchy, kinetic SFX text)
-  - **Audio & Multi-Voice Direction** (distinct voice profiles for narrator and each character role)
-  - **Retention & Comment-Bait Mechanics** (rewatch Easter eggs, lore callbacks, cultural triggers)
-  - **Ready-to-Use Output Template** for Thai short-form scripts & storyboards
+## ติดตั้ง
 
-## Installation
-
-Install using the Skills CLI:
-
-```bash
+```sh
 npx skills add kittipongkp/horror-short-storytelling
 ```
 
-Or copy `SKILL.md` into your agent's skills directory (e.g., `~/.agents/skills/rules-horror-short-storytelling/SKILL.md` or `.agents/skills/rules-horror-short-storytelling/SKILL.md`).
+ถ้าติดตั้งด้วยการคัดลอก ให้คัดลอก `SKILL.md`, `references/` และ `scripts/` ไปไว้ด้วยกันในโฟลเดอร์ `rules-horror-short-storytelling` ของเอเจนต์
+
+## ตัวอย่างคำสั่ง
+
+> วางเรื่องเฝ้าศพ 10 นาทีแบ่ง 3 EP ทำ EP.1 ก่อน ค้นคว้าฉากงานศพไทย เขียนบทให้ตามเรื่องง่าย คงภาพตัวละคร และผลิตวิดีโอแนวตั้งพร้อมเสียงไทยจาก Gemini TTS
